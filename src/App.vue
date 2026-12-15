@@ -3,9 +3,10 @@ import Navbar from './components/Navbar.vue'
 </script>
 
 <template>
-  <div class="min-h-screen font-sans text-gray-800 bg-white dark:bg-slate-900 dark:text-slate-100 selection:bg-rs-blue selection:text-white transition-colors duration-300">
+  <div class="min-h-screen font-sans text-ink bg-page selection:bg-rs-blue selection:text-white transition-colors duration-300">
+    <a href="#content" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:px-3 focus:py-2 focus:rounded-lg focus:bg-surface focus:text-ink">Skip to content</a>
     <Navbar />
-    <main>
+    <main id="content">
       <router-view />
     </main>
   </div>

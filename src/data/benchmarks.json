@@ -1,0 +1,174 @@
+{
+  "meta": {
+    "date": "2026-12-14T23:54:22.045035Z",
+    "dart": "3.11.5",
+    "os": "macos Version 26.6.2 (Build 25G83)",
+    "cpu": "Apple M5",
+    "versions": {
+      "rs_iron": "0.1.0",
+      "rs_iron_generator": "0.1.0",
+      "get_it": "9.3.0",
+      "injectable": "3.0.0",
+      "injectable_generator": "3.0.2",
+      "build_runner": "2.16.2"
+    },
+    "graph": {
+      "classes": 210,
+      "files": 21,
+      "eagerSingletons": 100,
+      "lazySingletons": 100,
+      "factories": 10
+    },
+    "buildRuns": 5
+  },
+  "runtime": {
+    "rs_iron": {
+      "startup": {
+        "median_ns": 47830.11985409067,
+        "min_ns": 47749.348619072436,
+        "max_ns": 48018.23866597186,
+        "samples": 15
+      },
+      "lookup_singleton": {
+        "median_ns": 21.027088165283203,
+        "min_ns": 20.684242248535156,
+        "max_ns": 21.91638946533203,
+        "samples": 15
+      },
+      "resolve_factory_chain": {
+        "median_ns": 717.2927856445312,
+        "min_ns": 713.5848999023438,
+        "max_ns": 720.611572265625,
+        "samples": 15
+      },
+      "cold_lazy_graph": {
+        "median_ns": 14449.27536231884,
+        "min_ns": 14382.482671707625,
+        "max_ns": 14487.08254568368,
+        "samples": 15
+      },
+      "scope_cycle": {
+        "median_ns": 3095.6365809922295,
+        "min_ns": 3090.7352062163777,
+        "max_ns": 3102.2514445108586,
+        "samples": 15
+      }
+    },
+    "injectable": {
+      "startup": {
+        "median_ns": 53028.88086642599,
+        "min_ns": 52880.86642599278,
+        "max_ns": 53227.43682310469,
+        "samples": 15
+      },
+      "lookup_singleton": {
+        "median_ns": 196.8059539794922,
+        "min_ns": 195.709228515625,
+        "max_ns": 197.80349731445312,
+        "samples": 15
+      },
+      "resolve_factory_chain": {
+        "median_ns": 5077.423095703125,
+        "min_ns": 5058.074951171875,
+        "max_ns": 5090.27099609375,
+        "samples": 15
+      },
+      "cold_lazy_graph": {
+        "median_ns": 34483.87096774193,
+        "min_ns": 34393.300248138956,
+        "max_ns": 34602.9776674938,
+        "samples": 15
+      },
+      "scope_cycle": {
+        "median_ns": 5113.766111470779,
+        "min_ns": 5099.582131716791,
+        "max_ns": 5161.61497263257,
+        "samples": 15
+      }
+    },
+    "get_it": {
+      "startup": {
+        "median_ns": 50136.715391229576,
+        "min_ns": 49909.71625107481,
+        "max_ns": 51884.78073946689,
+        "samples": 15
+      },
+      "lookup_singleton": {
+        "median_ns": 196.90895080566406,
+        "min_ns": 195.3144073486328,
+        "max_ns": 200.96588134765625,
+        "samples": 15
+      },
+      "resolve_factory_chain": {
+        "median_ns": 5077.2705078125,
+        "min_ns": 5049.530029296875,
+        "max_ns": 5101.654052734375,
+        "samples": 15
+      },
+      "cold_lazy_graph": {
+        "median_ns": 33355.294117647056,
+        "min_ns": 33258.82352941176,
+        "max_ns": 33425.882352941175,
+        "samples": 15
+      },
+      "scope_cycle": {
+        "median_ns": 5108.856739590685,
+        "min_ns": 5086.56786638438,
+        "max_ns": 5767.878146318513,
+        "samples": 15
+      }
+    }
+  },
+  "build": {
+    "rs_iron": {
+      "clean": {
+        "median_ms": 587,
+        "min_ms": 580,
+        "max_ms": 684,
+        "runs": 5
+      },
+      "incremental": {
+        "median_ms": 579,
+        "min_ms": 566,
+        "max_ms": 588,
+        "runs": 5
+      },
+      "noop": {
+        "median_ms": 549,
+        "min_ms": 541,
+        "max_ms": 583,
+        "runs": 5
+      }
+    },
+    "injectable": {
+      "clean": {
+        "median_ms": 1294,
+        "min_ms": 1267,
+        "max_ms": 1317,
+        "runs": 5
+      },
+      "incremental": {
+        "median_ms": 653,
+        "min_ms": 644,
+        "max_ms": 661,
+        "runs": 5
+      },
+      "noop": {
+        "median_ms": 547,
+        "min_ms": 545,
+        "max_ms": 556,
+        "runs": 5
+      }
+    }
+  },
+  "generatedCode": {
+    "rs_iron": {
+      "lines": 1397,
+      "bytes": 37088
+    },
+    "injectable": {
+      "lines": 257,
+      "bytes": 15878
+    }
+  }
+}
